@@ -1,16 +1,21 @@
-## Hi there 👋
+# RayDevMode
 
-<!--
-**TheRayDevMode/TheRayDevMode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我是 Ray，做了 8 年 Go 后端的独立开发者，现在做 AI 应用和 Agent。
 
-Here are some ideas to get you started:
+I'm Ray, an indie developer with eight years in Go backend development, now building AI apps and agents.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Clipdan
+
+**看一个视频，学几个词。** 我在公开开发一款看视频学英语的 Chrome 扩展。
+
+Learn English from videos, a few words at a time.
+
+[官网](https://clipdan.app) · [GitHub 项目主页](https://github.com/TheRayDevMode/clipdan)
+
+## 找到我
+
+[YouTube](https://www.youtube.com/@RayDevMode) · [B 站](https://space.bilibili.com/280267) · [抖音](https://www.douyin.com/user/MS4wLjABAAAATyeUPHRnAlYxXBpFOzYcaqn1KYjwwSreG0StOBVysD8)
+
+微信公众号 **RayDevMode**
+
+<img src="assets/raydevmode-official-account-qr.png" alt="RayDevMode 微信公众号二维码" width="160">
